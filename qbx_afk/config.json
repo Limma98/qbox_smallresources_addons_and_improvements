@@ -1,0 +1,7 @@
+{
+    "timeUntilAFKKick": 20000,
+    "ignoreGroupsForAFK": {
+        "mod": true,
+        "admin": true
+    }
+}
